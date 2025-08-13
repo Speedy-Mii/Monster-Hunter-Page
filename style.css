@@ -1,0 +1,48 @@
+body{
+    background-color: antiquewhite;
+    margin: 0;
+}
+
+#title{
+    text-align: center;
+    text-decoration: underline;
+    color: deepskyblue;
+}
+
+.main-nav{
+    background-color:lightcoral;
+    padding: 1mm;
+    width: 100%;
+}
+
+.test{
+    display:flex;
+    text-align: center;
+    list-style: none;
+}
+.test > li{
+    margin:auto;
+    border-left: solid 4px black;
+    padding: 10px;
+}
+
+
+.test > li:has(a:hover) {
+    border-left: solid 4px blue;
+}
+
+/*Links*/
+a {
+    color: black;
+}
+a:hover{
+    color:chartreuse;
+}
+
+
+/* Images */
+#image1{
+    display: block;
+    width: 10%;
+    margin: auto;
+}
